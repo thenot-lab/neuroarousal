@@ -11,7 +11,6 @@ Covers:
 """
 
 import json
-import math
 from unittest.mock import patch
 
 import numpy as np
@@ -23,14 +22,10 @@ from neuro_arousal.engine import (
     SimulationConfig,
     SubsystemParams,
     CouplingParams,
-    null_stimulus,
     pulse_stimulus,
     periodic_stimulus,
-    savage_config,
 )
 from neuro_arousal.digital_soul import (
-    DigitalSoul,
-    Regime,
     compute_alignment,
     compute_narrative_arc,
 )
@@ -38,8 +33,6 @@ from neuro_arousal.multimodal import (
     compute_appearance,
     render_character,
     _render_fallback,
-    CharacterAppearance,
-    _HAS_PIL,
 )
 
 
