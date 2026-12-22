@@ -15,7 +15,6 @@ Usage
 from __future__ import annotations
 
 import argparse
-import sys
 
 import uvicorn
 
@@ -57,11 +56,11 @@ def main() -> None:
         print(f"  Gradio UI (mobile-ready)  → http://{args.host}:{args.port}/ui")
         print(f"  REST API docs (Swagger)   → http://{args.host}:{args.port}/docs")
         print(f"  REST API docs (ReDoc)     → http://{args.host}:{args.port}/redoc")
-        print(f"  State inspector           → GET /state/{{step}}")
-        print(f"  Alignment                 → GET /alignment")
-        print(f"  Narrative arc             → GET /arc")
-        print(f"  Character image           → GET /character/image?step=N")
-        print(f"  PEFT adapters             → GET /adapters")
+        print("  State inspector           → GET /state/{step}")
+        print("  Alignment                 → GET /alignment")
+        print("  Narrative arc             → GET /arc")
+        print("  Character image           → GET /character/image?step=N")
+        print("  PEFT adapters             → GET /adapters")
         print()
 
         uvicorn.run(app, host=args.host, port=args.port)

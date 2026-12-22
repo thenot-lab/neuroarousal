@@ -17,7 +17,6 @@ import math
 from dataclasses import dataclass
 
 import numpy as np
-from numpy.typing import NDArray
 
 try:
     from PIL import Image, ImageDraw, ImageFont
@@ -61,9 +60,7 @@ def compute_appearance(
 ) -> CharacterAppearance:
     """Map simulation state → character visual parameters."""
     u1 = snapshot.get("u1", 0.0)
-    v1 = snapshot.get("v1", 0.0)
     u2 = snapshot.get("u2", 0.0)
-    v2 = snapshot.get("v2", 0.0)
     se = snapshot.get("soma_energy", 0.0)
     pe = snapshot.get("psyche_energy", 0.0)
     flux = snapshot.get("coupling_flux", 0.0)

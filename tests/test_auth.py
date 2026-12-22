@@ -1,7 +1,5 @@
 """Tests for authentication endpoints and token-based access control."""
 
-import os
-import tempfile
 
 import pytest
 from fastapi.testclient import TestClient

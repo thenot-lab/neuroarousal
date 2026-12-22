@@ -25,8 +25,6 @@ from pydantic import BaseModel, Field
 
 from neuro_arousal.digital_soul import (
     DigitalSoul,
-    Regime,
-    ArcPhase,
     PEFT_ADAPTERS,
 )
 from neuro_arousal.engine import (

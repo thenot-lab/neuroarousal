@@ -153,8 +153,10 @@ def _plot_phase_planes(results: dict, nullclines: dict) -> Figure:
     ax.plot(results["u1"], results["v1"], color=C_SOMA_U, lw=0.6, alpha=0.7)
     ax.plot(results["u1"][0], results["v1"][0], "o", color=C_SOMA_U, ms=5)
     ax.set_title("SOMA (u₁, v₁)", fontsize=10)
-    ax.set_xlabel("u₁"); ax.set_ylabel("v₁")
-    ax.legend(fontsize=7); ax.grid(alpha=0.3)
+    ax.set_xlabel("u₁")
+    ax.set_ylabel("v₁")
+    ax.legend(fontsize=7)
+    ax.grid(alpha=0.3)
 
     ax = axes[1]
     ax.plot(u_nc, nullclines["psyche_cubic"], "k-", lw=0.8, alpha=0.5,
@@ -164,8 +166,10 @@ def _plot_phase_planes(results: dict, nullclines: dict) -> Figure:
     ax.plot(results["u2"], results["v2"], color=C_PSYCHE_U, lw=0.6, alpha=0.7)
     ax.plot(results["u2"][0], results["v2"][0], "o", color=C_PSYCHE_U, ms=5)
     ax.set_title("PSYCHE (u₂, v₂)", fontsize=10)
-    ax.set_xlabel("u₂"); ax.set_ylabel("v₂")
-    ax.legend(fontsize=7); ax.grid(alpha=0.3)
+    ax.set_xlabel("u₂")
+    ax.set_ylabel("v₂")
+    ax.legend(fontsize=7)
+    ax.grid(alpha=0.3)
 
     plt.tight_layout()
     return fig

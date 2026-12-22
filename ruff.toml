@@ -1,0 +1,8 @@
+# Baseline lint for CI (added with .github/workflows/ci.yml).
+# Rule set: ruff's classic minimal default -- pycodestyle errors E4/E7/E9 and Pyflakes F.
+# Newer ruff releases widen their built-in default; this pins the baseline explicitly.
+target-version = "py312"
+extend-exclude = ["android", "ios"]
+
+[lint]
+select = ["E4", "E7", "E9", "F"]
